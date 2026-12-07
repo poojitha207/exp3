@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>CGPA Calculator</title> 
+    <style> 
+        body { 
+            text-align: center; 
+            font-family: Arial; 
+            background-color: lightblue; 
+        } 
+        input, button { 
+            margin: 5px; 
+            padding: 8px; 
+        }
+
+    </style> 
+</head>  
+ 
+<body> 
+ 
+    <h2>CGPA Calculator</h2> 
+ 
+    <input id="a" placeholder="Semester 1"> 
+    <input id="b" placeholder="Semester 2"> 
+    <input id="c" placeholder="Semester 3"> 
+    <input id="d" placeholder="Semester 4"> 
+ 
+    <br> 
+    <button onclick="cal()">Calculate</button> 
+ 
+    <h3 id="r"></h3> 
+ 
+    <script> 
+        function cal() { 
+            let cgpa = (+a.value + +b.value + +c.value + +d.value) / 4; 
+            r.innerHTML = "CGPA = " + cgpa.toFixed(2); 
+        } 
+    </script> 
+ 
+</body> 
+</html>

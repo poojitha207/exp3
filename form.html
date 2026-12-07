@@ -1,0 +1,29 @@
+```html
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Event registration form</title> 
+</head> 
+<body> 
+    <h1>Event registration form</h1> 
+    <form id="registration form"> 
+        <label for="name">enter name:</label> 
+        <input type="text" id="name" required> 
+        <br><br> 
+        <label for="email">enter email:</label> 
+        <input type="text" id="email" required> 
+        <br><br> 
+        <label for="workshop">select event:</label> 
+        <select id="workshop" name="workshop"> 
+            <option value="workshop">WORKSHOP</option> 
+            <option value="conference">CONFERENCE</option> 
+            <option value="class">class</option> 
+        </select> 
+        <br><br> 
+        <button type="submit">REGISTER</button> 
+    </form> 
+<script src="code.js"></script> 
+</body> 
+</html>
